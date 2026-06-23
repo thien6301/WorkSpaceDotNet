@@ -1,0 +1,6 @@
+@Kafka.POC.Api_HostAddress = http://localhost:5092
+
+GET {{Kafka.POC.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

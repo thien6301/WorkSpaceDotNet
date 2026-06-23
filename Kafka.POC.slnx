@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Kafka.POC.Api/Kafka.POC.Api.csproj" />
+    <Project Path="src/Kafka.POC.Application/Kafka.POC.Application.csproj" />
+    <Project Path="src/Kafka.POC.Consumer/Kafka.POC.Consumer.csproj" />
+    <Project Path="src/Kafka.POC.Domain/Kafka.POC.Domain.csproj" />
+    <Project Path="src/Kafka.POC.Infrastructure/Kafka.POC.Infrastructure.csproj" />
+    <Project Path="src/Kafka.POC.Producer/Kafka.POC.Producer.csproj" />
+    <Project Path="src/Kafka.POC.Shared/Kafka.POC.Shared.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Kafka.POC.IntegrationTests/Kafka.POC.IntegrationTests.csproj" />
+    <Project Path="tests/Kafka.POC.LoadTests/Kafka.POC.LoadTests.csproj" />
+    <Project Path="tests/Kafka.POC.UnitTests/Kafka.POC.UnitTests.csproj" />
+  </Folder>
+</Solution>
